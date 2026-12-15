@@ -64,7 +64,11 @@ The prediction includes the actual class prediction, leaf-frequency scores, mode
 
 The features are the benchmark identifier, dimensionality and evaluation budget. Each comparable configuration is grouped by function, dimension, budget, bounds and algorithm parameter configuration. Repeated trials and separate persisted runs are aggregated with medians. The target is the algorithm with the lowest median finite `best_score` among execution-successful runs.
 
+
+
 `GroupShuffleSplit` holds out whole configuration groups. A held-out accuracy is shown only if the test partition has enough samples and represents every observed winner class. The model is evaluated on known benchmark functions and does not claim generalisation to new functions. Current objective and optimiser implementations are two-dimensional; prediction requests for another dimension are rejected with HTTP 422.
+
+
 
 If there is not enough history or there is only one observed winner class, training returns `insufficient_data` and no recommendation is produced. If the storage path is not writable, numerical experiments continue but the training status explains that persistence failed.
 
