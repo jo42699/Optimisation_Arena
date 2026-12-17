@@ -4,6 +4,7 @@ This FastAPI service runs reproducible comparisons of Gradient Descent, Simulate
 
 ## Prerequisites and setup
 
+
 Python 3.11 or later is supported. From the repository root:
 
 ### Windows PowerShell
@@ -91,3 +92,7 @@ Insights send a compact summary of measured metrics, not the full landscape or t
 ## Frontend integration and limitations
 
 The current repository contained no frontend implementation or API conventions, so the service defaults to `http://localhost:3000` CORS and exposes the contract above. Set `CORS_ORIGINS` to the actual frontend origin(s) when connecting it. The service is synchronous and intended for bounded hackathon experiments; long-running workloads should later move to a background-job design. In-memory retention, machine-dependent runtimes and finite iteration/evaluation limits are deliberate initial-version limitations.
+
+
+
+
