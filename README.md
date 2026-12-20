@@ -213,8 +213,6 @@ The actual training command and prediction endpoint must match the implementatio
 - Run `npm run` to inspect available scripts.
 - Check the required Node.js version and terminal error.
 
-
-
 **Backend does not start**
 - Confirm the backend framework and entry point.
 - Activate the correct environment if applicable.
