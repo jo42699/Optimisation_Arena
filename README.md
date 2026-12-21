@@ -137,6 +137,8 @@ The second command lists available scripts. Run the development script defined i
 
 ### 4. Install backend dependencies
 
+
+
 If the backend uses Python, move into its directory and create a virtual environment:
 
 ```bash
