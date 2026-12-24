@@ -236,8 +236,6 @@ The actual training command and prediction endpoint must match the implementatio
 
 ## Future improvements
 
-
-
 Possible extensions include more benchmark functions, additional optimisation algorithms, automated experiment generation, decision-tree visualisation, reliability analysis across random seeds, performance heatmaps, experiment history, reproducible reports, and an AI experiment analyst grounded in actual metrics.
 
 ## Project summary
